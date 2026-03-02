@@ -29,6 +29,7 @@ void solve() {
     } else {
         cout << "Kamu" << endl;
     }
+    cout << "New feature" << "\n";
 }
  
 int main() {
